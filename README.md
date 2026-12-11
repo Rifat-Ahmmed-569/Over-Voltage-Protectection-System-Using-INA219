@@ -157,9 +157,9 @@ The firmware is organized into functional modules:
 
 The following video demonstrates the startup animation that will be played when the system powers on or reboots.
 
-https://github.com/Rifat-Ahmed-569/DC-Over-Voltage-Protectection-System-Using-INA219/blob/main/video/WhatsApp%20Video%202026-12-11%20at%207.17.36%20AM.mp4
 
-[▶ Watch Startup Animation](video/WhatsApp%20Video%202026-12-11%20at%207.17.36%20AM.mp4)
+[▶ Watch Startup Animation](
+https://github.com/Rifat-Ahmed-569/DC-Over-Voltage-Protectection-System-Using-INA219/blob/main/video/WhatsApp%20Video%202026-12-11%20at%207.17.36%20AM.mp4)
 
 ## Repository
 

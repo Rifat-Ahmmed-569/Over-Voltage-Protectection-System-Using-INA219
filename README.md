@@ -158,13 +158,6 @@ The firmware is organized into functional modules:
 The following video demonstrates the startup animation that will be played when the system powers on or reboots.
 
 
-[▶ Watch Startup Animation](
-https://github.com/Rifat-Ahmed-569/DC-Over-Voltage-Protectection-System-Using-INA219/blob/main/video/WhatsApp%20Video%202026-12-11%20at%207.17.36%20AM.mp4)
-
-## Repository
-
-[DC Over-Voltage Protection System Using INA219](https://github.com/Rifat-Ahmed-569/DC-Over-Voltage-Protectection-System-Using-INA219)
-
 ## Future Improvements
 
 - Data logging using an SD card.
@@ -176,7 +169,7 @@ https://github.com/Rifat-Ahmed-569/DC-Over-Voltage-Protectection-System-Using-IN
 
 ## Safety Considerations
 
-This project is a prototype for DC power monitoring and protection.
+This project is a prototype for AC power monitoring and protection.
 
 - Verify the voltage and current ratings of the relay/SSR modules before connecting a load.
 - Ensure the switching devices are suitable for DC loads. Many AC SSRs cannot safely switch DC.
@@ -188,6 +181,3 @@ This project is a prototype for DC power monitoring and protection.
 
 ---
 
-**Developed by:** [Rifat Ahmmed](https://github.com/Rifat-Ahmed-569)
-
-*Building practical electronics, embedded systems, and intelligent hardware solutions.*

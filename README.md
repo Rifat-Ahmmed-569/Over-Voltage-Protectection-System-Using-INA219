@@ -1,4 +1,4 @@
-# DC Over-Voltage Protection System Using INA219
+#  Over-Voltage Protection System Using INA219
 
 <img width="2000" height="1414" alt="Robotics   IoT project service flyer (1)" src="https://github.com/user-attachments/assets/9c387457-343c-4d9b-b68a-c0a2af8659b5" />
 
@@ -12,6 +12,8 @@ The project uses an INA219 current and voltage sensor, a 10K NTC thermistor, two
 The system continuously monitors the electrical and thermal conditions of a DC power supply. When voltage, current, or temperature exceeds predefined safety thresholds, the controller activates the protection mechanism and disconnects the corresponding outputs.
 
 It also includes a startup animation, sensor stabilization, warning indicators, fault detection, and automatic recovery functionality.
+
+
 
 ## Key Features
 
@@ -30,6 +32,9 @@ It also includes a startup animation, sensor stabilization, warning indicators, 
 - **Startup Animation:** Includes an animated boot sequence with LED effects and sound.
 - **Automatic Recovery:** Restores outputs after monitored conditions remain within safe limits for the configured recovery period.
 - **Fail-Safe Initialization:** Keeps outputs OFF if the INA219 sensor cannot be initialized.
+
+- <img width="1280" height="721" alt="image" src="https://github.com/user-attachments/assets/5db7b43f-359c-43bb-a179-a99a8ac12491" />
+
 
 ## Hardware Components
 
@@ -153,9 +158,6 @@ The firmware is organized into functional modules:
 6. Upload the firmware.
 7. Open Serial Monitor at 115200 baud to inspect sensor measurements and system status.
 
-## Startup Animation Demo
-
-The following video demonstrates the startup animation that will be played when the system powers on or reboots.
 
 
 ## Future Improvements
@@ -166,18 +168,6 @@ The following video demonstrates the startup animation that will be played when 
 - Configurable protection thresholds.
 - Improved sensor calibration.
 - Web-based real-time monitoring dashboard.
-
-## Safety Considerations
-
-This project is a prototype for AC power monitoring and protection.
-
-- Verify the voltage and current ratings of the relay/SSR modules before connecting a load.
-- Ensure the switching devices are suitable for DC loads. Many AC SSRs cannot safely switch DC.
-- Use appropriately rated fuses and wiring.
-- Verify that the relay contacts or SSR outputs fail safely under the intended fault conditions.
-- Test protection behavior with a current-limited DC supply before connecting valuable equipment.
-
-**Important:** Software-controlled protection should not be treated as a substitute for properly rated hardware protection.
 
 ---
 

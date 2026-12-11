@@ -170,4 +170,4 @@ The firmware is organized into functional modules:
 - Web-based real-time monitoring dashboard.
 
 ---
-
+### Arduino IDE guide - https://docs.arduino.cc/software/ide-v2/tutorials/getting-started-ide-v2/

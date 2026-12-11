@@ -153,10 +153,13 @@ The firmware is organized into functional modules:
 6. Upload the firmware.
 7. Open Serial Monitor at 115200 baud to inspect sensor measurements and system status.
 
-## Project Demonstration
+## Startup Animation Demo
 
-**Video Demonstration:**  
-[Watch the project on YouTube](https://youtu.be/LHzCNXIlVcA)
+The following video demonstrates the startup animation that will be played when the system powers on or reboots.
+
+https://github.com/Rifat-Ahmed-569/DC-Over-Voltage-Protectection-System-Using-INA219/blob/main/video/WhatsApp%20Video%202026-12-11%20at%207.17.36%20AM.mp4
+
+[▶ Watch Startup Animation](video/WhatsApp%20Video%202026-12-11%20at%207.17.36%20AM.mp4)
 
 ## Repository
 
